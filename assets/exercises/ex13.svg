@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="ضم لوحي الكتف للخلف وللأسفل">
+  <defs>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f8f7f5"/>
+    <stop offset="100%" stop-color="#f3f2ef"/>
+  </linearGradient>
+  <linearGradient id="skinG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f2ccb1"/>
+    <stop offset="52%" stop-color="#e4b597"/>
+    <stop offset="100%" stop-color="#c79272"/>
+  </linearGradient>
+  <linearGradient id="skinH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2ccb1"/>
+    <stop offset="58%" stop-color="#e4b597"/>
+    <stop offset="100%" stop-color="#c79272"/>
+  </linearGradient>
+  <linearGradient id="skinBack" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#d5a587"/>
+    <stop offset="100%" stop-color="#b58062"/>
+  </linearGradient>
+  <linearGradient id="tankG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#b1b9bb"/>
+    <stop offset="55%" stop-color="#959d9f"/>
+    <stop offset="100%" stop-color="#6e777a"/>
+  </linearGradient>
+  <linearGradient id="tankH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#b1b9bb"/>
+    <stop offset="50%" stop-color="#959d9f"/>
+    <stop offset="100%" stop-color="#6e777a"/>
+  </linearGradient>
+  <linearGradient id="shortsG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#505d62"/>
+    <stop offset="60%" stop-color="#3a4549"/>
+    <stop offset="100%" stop-color="#283134"/>
+  </linearGradient>
+  <linearGradient id="shoeG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#b3a598"/>
+    <stop offset="70%" stop-color="#9a8a7d"/>
+    <stop offset="100%" stop-color="#72645a"/>
+  </linearGradient>
+  <linearGradient id="matG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#7e8a8f"/>
+    <stop offset="100%" stop-color="#566166"/>
+  </linearGradient>
+  <linearGradient id="rollerG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5c686e"/>
+    <stop offset="45%" stop-color="#3e494d"/>
+    <stop offset="100%" stop-color="#2a3336"/>
+  </linearGradient>
+  <linearGradient id="tealG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9dc4ba" stop-opacity="0.92"/>
+    <stop offset="50%" stop-color="#4e9485" stop-opacity="0.88"/>
+    <stop offset="100%" stop-color="#266e63" stop-opacity="0.90"/>
+  </linearGradient>
+  <linearGradient id="breathG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#a2cdd6" stop-opacity="0.86"/>
+    <stop offset="55%" stop-color="#4e91a0" stop-opacity="0.72"/>
+    <stop offset="100%" stop-color="#2f6f7e" stop-opacity="0.80"/>
+  </linearGradient>
+  <linearGradient id="wallG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#e3e6e3"/>
+    <stop offset="18%" stop-color="#ebedea"/>
+    <stop offset="100%" stop-color="#eff1ee"/>
+  </linearGradient>
+  <radialGradient id="shadowG" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#3c4648" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#3c4648" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2 z" fill="#4c5c61"/>
+  </marker>
+  <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2 z" fill="#266e63"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2 z" fill="#2f6f7e"/>
+  </marker>
+  <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="2.5"/>
+  </filter>
+  <clipPath id="ex13BackClip">
+    <path d="M 434 206 C 452 198 508 198 526 206 C 546 232 544 288 526 322 C 506 344 454 344 434 322 C 416 288 414 232 434 206 Z"/>
+  </clipPath>
+  <clipPath id="ex10TorsoClip">
+    <path d="M 442 216 C 454 225 468 228 480 228 C 492 228 506 225 518 216 L 539 226 C 534 252 536 274 542 294 L 536 376 L 424 376 L 418 294 C 424 274 426 252 421 226 Z"/>
+  </clipPath>
+</defs>
+  <rect width="960" height="720" fill="url(#bgGrad)"/>
+  <line x1="90" y1="616" x2="870" y2="616" stroke="#c9cdcb" stroke-width="1.6"/>
+  
+  <ellipse cx="480" cy="616" rx="115" ry="12" fill="url(#shadowG)"/>
+
+  <!-- Legs rear view -->
+  <path d="M 432 454 L 474 454 C 472 505 466 558 462 606 L 434 606 C 430 558 424 505 432 454 Z" fill="url(#skinH)" stroke="#2f383a" stroke-width="1.65"/>
+  <path d="M 528 454 L 486 454 C 488 505 494 558 498 606 L 526 606 C 530 558 536 505 528 454 Z" fill="url(#skinH)" stroke="#2f383a" stroke-width="1.65"/>
+  <path d="M 434 532 C 442 544 452 544 458 534" fill="none" stroke="#c79272" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 526 532 C 518 544 508 544 502 534" fill="none" stroke="#c79272" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M 430 598 L 464 598 L 466 616 C 460 622 436 622 428 616 Z" fill="url(#shoeG)" stroke="#2f383a" stroke-width="1.6"/>
+  <path d="M 429 612 L 465 612 L 465 618 C 458 622 436 622 429 618 Z" fill="#e8e4df" stroke="#2f383a" stroke-width="1.3"/>
+  <path d="M 530 598 L 496 598 L 494 616 C 500 622 524 622 532 616 Z" fill="url(#shoeG)" stroke="#2f383a" stroke-width="1.6"/>
+  <path d="M 531 612 L 495 612 L 495 618 C 502 622 524 622 531 618 Z" fill="#e8e4df" stroke="#2f383a" stroke-width="1.3"/>
+
+  <!-- Shorts -->
+  <path d="M 418 370 L 542 370 L 550 456 C 530 462 504 462 486 456 L 480 432 L 474 456 C 456 462 430 462 410 456 Z" fill="url(#shortsG)" stroke="#2f383a" stroke-width="1.65" stroke-linejoin="round"/>
+  <path d="M 418 380 L 542 380" fill="none" stroke="#283134" stroke-width="1.25"/>
+  <line x1="480" y1="382" x2="480" y2="432" stroke="#283134" stroke-width="1.25"/>
+
+  <!-- Natural smooth arms down at sides -->
+  <path d="M 408 214 C 388 228 374 264 366 318 C 362 346 364 372 370 384 C 378 392 388 384 390 368 C 398 332 410 296 420 264 Z" fill="url(#skinH)" stroke="#2f383a" stroke-width="1.65" stroke-linejoin="round"/>
+  <path d="M 552 214 C 572 228 586 264 594 318 C 598 346 596 372 590 384 C 582 392 572 384 570 368 C 562 332 550 296 540 264 Z" fill="url(#skinH)" stroke="#2f383a" stroke-width="1.65" stroke-linejoin="round"/>
+  <path d="M 365 376 C 361 388 363 402 371 406 C 379 408 385 398 385 382 Z" fill="url(#skinG)" stroke="#2f383a" stroke-width="1.45"/>
+  <path d="M 595 376 C 599 388 597 402 589 406 C 581 408 575 398 575 382 Z" fill="url(#skinG)" stroke="#2f383a" stroke-width="1.45"/>
+
+  <!-- Torso tank top -->
+  <path d="M 432 204 C 406 208 392 220 390 242 L 406 276 L 418 374 L 542 374 L 554 276 L 570 242 C 568 220 554 208 528 204 C 508 200 452 200 432 204 Z" fill="url(#tankH)" stroke="#2f383a" stroke-width="1.65" stroke-linejoin="round"/>
+  <!-- Open racerback exposing scapulae cleanly -->
+  <path d="M 434 206 C 452 198 508 198 526 206 C 546 232 544 288 526 322 C 506 344 454 344 434 322 C 416 288 414 232 434 206 Z" fill="url(#skinG)" stroke="#2f383a" stroke-width="1.5"/>
+
+  <!-- Rhomboids + middle/lower trapezius CLIPPED cleanly inside open back! -->
+  <g clip-path="url(#ex13BackClip)">
+    <line x1="480" y1="196" x2="480" y2="346" stroke="#c79272" stroke-width="1.4" stroke-dasharray="4,4"/>
+    <path d="M 480 212 L 420 240 L 442 296 L 480 338 L 518 296 L 540 240 Z" fill="url(#tealG)" stroke="#266e63" stroke-width="1.15"/>
+    <path d="M 432 238 L 468 244 L 462 292 Z" fill="#ffffff" fill-opacity="0.28" stroke="#266e63" stroke-width="1"/>
+    <path d="M 528 238 L 492 244 L 498 292 Z" fill="#ffffff" fill-opacity="0.28" stroke="#266e63" stroke-width="1"/>
+    <path d="M 430 246 L 478 248" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 434 259 L 478 262" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 439 272 L 478 280" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 447 286 L 478 304" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 458 304 L 478 326" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 530 246 L 482 248" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 526 259 L 482 262" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 521 272 L 482 280" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 513 286 L 482 304" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 502 304 L 482 326" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+  </g>
+
+  <!-- Neck & rear head -->
+  <path d="M 456 176 L 456 206 C 468 210 492 210 504 206 L 504 176 Z" fill="url(#skinH)" stroke="#2f383a" stroke-width="1.6"/>
+  <ellipse cx="445" cy="148" rx="5.5" ry="10.5" fill="#e4b597" stroke="#2f383a" stroke-width="1.35"/>
+  <ellipse cx="515" cy="148" rx="5.5" ry="10.5" fill="#e4b597" stroke="#2f383a" stroke-width="1.35"/>
+  <path d="M 448 140 C 448 106 462 96 480 96 C 498 96 512 106 512 140 C 512 168 498 184 480 184 C 462 184 448 168 448 140 Z" fill="#47423c" stroke="#2f383a" stroke-width="1.65"/>
+  <path d="M 464 114 C 474 108 486 108 496 114 M 458 130 C 472 124 488 124 502 130" fill="none" stroke="#665e55" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.55"/>
+
+  <!-- Inward & DOWNWARD retraction arrows -->
+  <line x1="416" y1="242" x2="458" y2="262" stroke="#4c5c61" stroke-width="2.3" marker-end="url(#arr)"/>
+  <line x1="544" y1="242" x2="502" y2="262" stroke="#4c5c61" stroke-width="2.3" marker-end="url(#arr)"/>
+  <line x1="402" y1="176" x2="402" y2="206" stroke="#266e63" stroke-width="1.8" marker-end="url(#arrTeal)"/>
+  <line x1="558" y1="176" x2="558" y2="206" stroke="#266e63" stroke-width="1.8" marker-end="url(#arrTeal)"/>
+
+</svg>

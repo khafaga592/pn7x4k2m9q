@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" role="img" aria-label="فتح الركبة الجانبي المحارة مع ثبات الحوض عمودياً">
+  <defs>
+  <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f8f7f5"/>
+    <stop offset="100%" stop-color="#f3f2ef"/>
+  </linearGradient>
+  <linearGradient id="skinG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f2ccb1"/>
+    <stop offset="52%" stop-color="#e4b597"/>
+    <stop offset="100%" stop-color="#c79272"/>
+  </linearGradient>
+  <linearGradient id="skinH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#f2ccb1"/>
+    <stop offset="58%" stop-color="#e4b597"/>
+    <stop offset="100%" stop-color="#c79272"/>
+  </linearGradient>
+  <linearGradient id="skinBack" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#d5a587"/>
+    <stop offset="100%" stop-color="#b58062"/>
+  </linearGradient>
+  <linearGradient id="tankG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#b1b9bb"/>
+    <stop offset="55%" stop-color="#959d9f"/>
+    <stop offset="100%" stop-color="#6e777a"/>
+  </linearGradient>
+  <linearGradient id="tankH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#b1b9bb"/>
+    <stop offset="50%" stop-color="#959d9f"/>
+    <stop offset="100%" stop-color="#6e777a"/>
+  </linearGradient>
+  <linearGradient id="shortsG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#505d62"/>
+    <stop offset="60%" stop-color="#3a4549"/>
+    <stop offset="100%" stop-color="#283134"/>
+  </linearGradient>
+  <linearGradient id="shoeG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#b3a598"/>
+    <stop offset="70%" stop-color="#9a8a7d"/>
+    <stop offset="100%" stop-color="#72645a"/>
+  </linearGradient>
+  <linearGradient id="matG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#7e8a8f"/>
+    <stop offset="100%" stop-color="#566166"/>
+  </linearGradient>
+  <linearGradient id="rollerG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#5c686e"/>
+    <stop offset="45%" stop-color="#3e494d"/>
+    <stop offset="100%" stop-color="#2a3336"/>
+  </linearGradient>
+  <linearGradient id="tealG" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#9dc4ba" stop-opacity="0.92"/>
+    <stop offset="50%" stop-color="#4e9485" stop-opacity="0.88"/>
+    <stop offset="100%" stop-color="#266e63" stop-opacity="0.90"/>
+  </linearGradient>
+  <linearGradient id="breathG" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#a2cdd6" stop-opacity="0.86"/>
+    <stop offset="55%" stop-color="#4e91a0" stop-opacity="0.72"/>
+    <stop offset="100%" stop-color="#2f6f7e" stop-opacity="0.80"/>
+  </linearGradient>
+  <linearGradient id="wallG" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#e3e6e3"/>
+    <stop offset="18%" stop-color="#ebedea"/>
+    <stop offset="100%" stop-color="#eff1ee"/>
+  </linearGradient>
+  <radialGradient id="shadowG" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#3c4648" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#3c4648" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2 z" fill="#4c5c61"/>
+  </marker>
+  <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2 z" fill="#266e63"/>
+  </marker>
+  <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1.5 1.8 L 8.5 5 L 1.5 8.2 z" fill="#2f6f7e"/>
+  </marker>
+  <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="2.5"/>
+  </filter>
+  <clipPath id="ex13BackClip">
+    <path d="M 434 206 C 452 198 508 198 526 206 C 546 232 544 288 526 322 C 506 344 454 344 434 322 C 416 288 414 232 434 206 Z"/>
+  </clipPath>
+  <clipPath id="ex10TorsoClip">
+    <path d="M 442 216 C 454 225 468 228 480 228 C 492 228 506 225 518 216 L 539 226 C 534 252 536 274 542 294 L 536 376 L 424 376 L 418 294 C 424 274 426 252 421 226 Z"/>
+  </clipPath>
+</defs>
+  <rect width="960" height="720" fill="url(#bgGrad)"/>
+  <line x1="90" y1="580" x2="870" y2="580" stroke="#c9cdcb" stroke-width="1.6"/>
+  
+  
+  <ellipse cx="480.0" cy="576" rx="373.7" ry="8" fill="url(#shadowG)"/>
+  <path d="M 124 558 L 836 558 Q 850 558 850 564.3 L 850 568 Q 850 572 842 572 L 118 572 Q 110 572 110 568 L 110 564.3 Q 110 558 124 558 Z" fill="url(#matG)" stroke="#2f383a" stroke-width="1.6" stroke-linejoin="round"/>
+  <line x1="128" y1="562" x2="832" y2="562" stroke="#a3adb1" stroke-width="1" stroke-opacity="0.55"/>
+
+
+  <!-- Bottom (RIGHT) bent leg lying flat on mat -->
+  <path d="M 466 512 L 610 518 C 632 520 644 532 642 544 L 742 532 L 746 552 L 618 558 C 594 558 550 554 468 548 Z" fill="url(#skinBack)" stroke="#2f383a" stroke-width="1.65" stroke-linejoin="round"/>
+  
+  <g transform="translate(736,548) rotate(-14)">
+    <path d="M -18 -4 C -20 -16 -14 -28 -6 -32 L 10 -26 C 18 -21 30 -13 44 -9 C 52 -7 56 -3 55 2 L -18 2 Z" fill="url(#shoeG)" stroke="#2f383a" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M -20 1 L 56 1 C 57 5 55 9 48 9 L -16 9 C -21 9 -21 4 -20 1 Z" fill="#e8e4df" stroke="#2f383a" stroke-width="1.45" stroke-linejoin="round"/>
+    <path d="M 10 -21 L 19 -17 M 15 -18 L 24 -14 M 20 -15 L 28 -12" stroke="#e2dcd4" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M -10 -24 C -2 -16 14 -14 38 -6" fill="none" stroke="#72645a" stroke-width="1.05" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Top (LEFT) bent leg opening upward while heel touches bottom ankle! -->
+  <path d="M 454 456
+           L 592 380
+           C 614 368 634 378 638 398
+           L 738 514
+           L 708 526
+           L 612 424
+           L 476 502 Z" fill="url(#skinG)" stroke="#2f383a" stroke-width="1.7" stroke-linejoin="round"/>
+  
+  <g transform="translate(722,520) rotate(-28)">
+    <path d="M -18 -4 C -20 -16 -14 -28 -6 -32 L 10 -26 C 18 -21 30 -13 44 -9 C 52 -7 56 -3 55 2 L -18 2 Z" fill="url(#shoeG)" stroke="#2f383a" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M -20 1 L 56 1 C 57 5 55 9 48 9 L -16 9 C -21 9 -21 4 -20 1 Z" fill="#e8e4df" stroke="#2f383a" stroke-width="1.45" stroke-linejoin="round"/>
+    <path d="M 10 -21 L 19 -17 M 15 -18 L 24 -14 M 20 -15 L 28 -12" stroke="#e2dcd4" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M -10 -24 C -2 -16 14 -14 38 -6" fill="none" stroke="#72645a" stroke-width="1.05" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Shorts / stacked vertical pelvis -->
+  <path d="M 382 444 L 496 446 C 514 456 516 518 492 548 L 386 544 C 368 524 366 472 382 444 Z" fill="url(#shortsG)" stroke="#2f383a" stroke-width="1.65" stroke-linejoin="round"/>
+  <line x1="406" y1="446" x2="408" y2="544" stroke="#283134" stroke-width="1.25"/>
+
+  <!-- GLUTEUS MEDIUS highlight -->
+  <g>
+    <path d="M 408 450 C 436 444 468 450 486 468 C 488 492 470 510 440 508 C 414 504 402 480 408 450 Z" fill="url(#tealG)" stroke="#266e63" stroke-width="1.15"/>
+    <path d="M 418 456 C 432 468 446 482 456 502" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.58"/>
+    <path d="M 434 452 C 446 464 458 478 466 498" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.58"/>
+    <path d="M 452 454 C 462 464 472 474 478 490" fill="none" stroke="#266e63" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.58"/>
+  </g>
+
+  <!-- Side-lying torso -->
+  <path d="M 244 458 C 288 444 342 442 396 446 L 396 544 C 338 548 282 548 236 538 C 220 518 220 478 244 458 Z" fill="url(#tankG)" stroke="#2f383a" stroke-width="1.65" stroke-linejoin="round"/>
+  <!-- Supporting bottom arm resting cleanly under head -->
+  <path d="M 252 534 C 228 538 190 540 166 534 C 154 530 156 512 172 512 L 222 510 Z" fill="url(#skinBack)" stroke="#2f383a" stroke-width="1.6"/>
+  <!-- Top LEFT hand resting lightly on iliac crest -->
+  <path d="M 278 458 C 310 434 346 420 388 422 C 402 422 414 434 420 446 C 424 454 410 462 402 454 C 392 444 380 440 364 440 C 334 442 308 454 292 468 Z" fill="url(#skinG)" stroke="#2f383a" stroke-width="1.65" stroke-linejoin="round"/>
+
+  <!-- Head resting calmly side-lying -->
+  <g transform="translate(204,484) rotate(-8)">
+    <path d="M -38 22 C -46 10 -44 -14 -30 -28 C -16 -40 10 -40 24 -28 C 36 -16 38 6 28 22 C 18 36 -18 36 -38 22 Z" fill="url(#skinG)" stroke="#2f383a" stroke-width="1.65"/>
+    <path d="M -38 22 C -48 6 -46 -18 -30 -30 C -14 -42 12 -40 26 -24 C 14 -26 -2 -20 -10 -8 C -16 2 -14 16 -22 24 C -28 28 -34 26 -38 22 Z" fill="#47423c" stroke="#2f383a" stroke-width="1.6"/>
+    <path d="M 4 -8 C 8 -10 12 -10 15 -8" fill="none" stroke="#47423c" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 5 -1 C 9 -3 12 -2 14 0" fill="none" stroke="#2f383a" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="10" cy="-1" r="1.5" fill="#2f383a"/>
+    <path d="M 10 14 C 15 15 19 14 21 12" fill="none" stroke="#9e6d57" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M -14 2 C -18 -2 -18 -8 -12 -10 C -6 -12 -3 -6 -4 0 C -5 4 -10 6 -14 2 Z" fill="#e4b597" stroke="#2f383a" stroke-width="1.3"/>
+  </g>
+
+  <line x1="432" y1="396" x2="432" y2="558" stroke="#2f383a" stroke-width="1.4" stroke-dasharray="5,5" stroke-opacity="0.68"/>
+  <path d="M 656 474 A 90 90 0 0 0 644 388" fill="none" stroke="#4c5c61" stroke-width="2.1" marker-end="url(#arr)"/>
+
+</svg>

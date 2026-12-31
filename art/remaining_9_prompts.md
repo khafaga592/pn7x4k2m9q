@@ -1,0 +1,15 @@
+# Style-matched prompts for the remaining 9 raster plates
+
+The first 10 high-resolution anatomical plates (`ex01`–`ex09`, `ex11`) were generated with `generate_image` using `ex01_step_up_v2` as the golden style reference. The remaining 9 (`ex10`, `ex12`–`ex19`) are currently rendered as custom anatomically accurate vector SVGs sharing the exact sampled color palette (`#f6f5f3` background, `#e4b597` skin, `#47423c` hair, `#959d9f` tank, `#3a4549` shorts, `#2d7a6e` / `#4e9485` sage-teal muscles).
+
+If you ever wish to replace those 9 SVGs with matching shaded raster plates after image-generation quota resets, pass `ex01.webp` as the style reference image with the following prompts (4:3 aspect ratio):
+
+1. **ex10 (Wall Slides — back flat against wall)**: Three-quarter front-side view with entire back, head, shoulder blades, elbows, and backs of forearms/wrists pressed flat against a vertical light-grey wall behind him, goalpost W-shape arms, shoulders depressed low, upward arrows beside forearms, downward arrows above shoulders, sage-teal highlight on scapular stabilizers.
+2. **ex12 (Deep Neck Flexor Hold)**: Strict side view supine on dark-slate mat, bent knees, head lifted ONLY 1 cm off mat with subtle chin tuck, sage-teal highlight on deep anterior neck flexors, tiny 1 cm vertical spacing indicator under occiput.
+3. **ex13 (Scapular Retraction)**: Straight posterior standing back view, arms relaxed down, shoulder blades drawn back, inward, and down away from ears, sage-teal highlight on rhomboids + middle/lower trapezius, inward-downward arrows.
+4. **ex14 (Thoracic Extension)**: Strict side view supine on dark-slate mat, foam roller strictly under mid-back/shoulder blades (NOT lower back), pelvis/lower back flat grounded, hands behind head, gentle extension over roller, sage-teal thoracic highlight.
+5. **ex15 (Glute Bridge)**: Strict side view supine on dark-slate mat, hips elevated high so shoulder-hip-knee form one straight diagonal line, pushing through heels, sage-teal gluteus maximus highlight.
+6. **ex16 (Clamshell)**: Front three-quarter side-lying on right side on dark-slate mat, hips strictly stacked vertically, feet touching, top left knee opening upward, free hand on hip crest, sage-teal left gluteus medius highlight.
+7. **ex17 (Dead Bug)**: Strict side view supine on dark-slate mat, lower back 100% glued flat, right arm extended overhead, left leg extended low, opposite arm vertical + knee 90° tabletop, sage-teal lower transverse abdominis highlight.
+8. **ex18 (Bird Dog)**: Side three-quarter quadruped tabletop facing right, spine completely flat/level like a table, right arm extended forward, left leg extended back AT hip height (not higher!), sage-teal glute + lateral core highlight, straight dashed line from heel to wrist.
+9. **ex19 (Diaphragmatic Breathing)**: Elevated three-quarter supine view on dark-slate mat, bent knees, both hands resting gently on sides of lower ribcage, calm slate-teal diaphragm + lower lateral ribs highlight with gentle outward expansion arrows.

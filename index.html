@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1F6B60" />
+  <meta name="description" content="برنامج تأهيلي من ٨ أسابيع لتصحيح ميل الحوض واستقامة الرقبة — ١٩ تمريناً مشروحاً برسوم تشريحية، جدول أسبوعي، مؤقت للثبات والراحة والتنفس، وسجل تقدم يعمل دون إنترنت." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="تأهيل الحوض" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>برنامج تصحيح ميل الحوض واستقامة الرقبة · ٨ أسابيع</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top compact sticky bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <div class="brand">
+          <img src="./assets/icons/favicon.svg" alt="" class="brand-mark" width="32" height="32" />
+          <div class="brand-text">
+            <span class="brand-title">تأهيل الحوض والرقبة</span>
+            <span class="brand-sub" id="topbar-sub">خطة ٨ أسابيع · الأسبوع ١</span>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span id="offline-pill" class="status-pill is-hidden" aria-live="polite">دون إنترنت</span>
+          <button type="button" id="btn-install-header" class="icon-chip is-hidden" aria-label="تثبيت التطبيق على الجهاز">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12m0 0-4-4m4 4 4-4"/>
+              <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+            </svg>
+            <span>تثبيت</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main scrollable view container -->
+    <main id="main-content" class="main-content" tabindex="-1">
+      <section id="view-today" class="view is-active" aria-label="اليوم والجدول"></section>
+      <section id="view-exercises" class="view" aria-label="التمارين الـ ١٩"></section>
+      <section id="view-timer" class="view" aria-label="المؤقت"></section>
+      <section id="view-log" class="view" aria-label="السجل والتدرج"></section>
+      <section id="view-safety" class="view" aria-label="السلامة والقواعد"></section>
+    </main>
+
+    <!-- Bottom thumb-friendly navigation bar -->
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+      <button type="button" class="nav-btn is-active" data-view="today" id="nav-today" aria-current="page">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="17" rx="3"/>
+          <path d="M16 2v4M8 2v4M3 10h18"/>
+          <path d="m9 15 2 2 4-4"/>
+        </svg>
+        <span>اليوم</span>
+      </button>
+      <button type="button" class="nav-btn" data-view="exercises" id="nav-exercises">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="4" width="7" height="7" rx="2"/>
+          <rect x="13" y="4" width="7" height="7" rx="2"/>
+          <rect x="4" y="13" width="7" height="7" rx="2"/>
+          <rect x="13" y="13" width="7" height="7" rx="2"/>
+        </svg>
+        <span>التمارين</span>
+      </button>
+      <button type="button" class="nav-btn" data-view="timer" id="nav-timer">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="13" r="8"/>
+          <path d="M12 9v4l2.5 2"/>
+          <path d="M9 2h6M12 2v3"/>
+        </svg>
+        <span>المؤقت</span>
+      </button>
+      <button type="button" class="nav-btn" data-view="log" id="nav-log">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19h16"/>
+          <path d="M7 15v-4M12 15V7M17 15v-6"/>
+        </svg>
+        <span>السجل</span>
+      </button>
+      <button type="button" class="nav-btn" data-view="safety" id="nav-safety">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3 4 6v6c0 5 3.5 8.5 8 9 4.5-.5 8-4 8-9V6l-8-3Z"/>
+          <path d="M12 8v4m0 4h.01"/>
+        </svg>
+        <span>السلامة</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Full-screen illustration zoom modal -->
+  <div id="lightbox-modal" class="modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-backdrop" data-close-modal="lightbox-modal"></div>
+    <div class="modal-sheet modal-sheet-image">
+      <div class="modal-head">
+        <div>
+          <h2 id="lightbox-title" class="modal-title"></h2>
+          <p id="lightbox-sub" class="modal-sub"></p>
+        </div>
+        <button type="button" class="close-btn" data-close-modal="lightbox-modal" aria-label="إغلاق الصورة">✕</button>
+      </div>
+      <div class="lightbox-frame">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <p id="lightbox-cue" class="lightbox-cue"></p>
+    </div>
+  </div>
+
+  <!-- Quick exercise detail drawer / full card modal (used from Today session list) -->
+  <div id="exercise-modal" class="modal is-hidden" role="dialog" aria-modal="true" aria-labelledby="ex-modal-title">
+    <div class="modal-backdrop" data-close-modal="exercise-modal"></div>
+    <div class="modal-sheet modal-sheet-tall">
+      <div class="modal-head">
+        <div>
+          <span id="ex-modal-kicker" class="kicker"></span>
+          <h2 id="ex-modal-title" class="modal-title"></h2>
+        </div>
+        <button type="button" class="close-btn" data-close-modal="exercise-modal" aria-label="إغلاق بطاقة التمرين">✕</button>
+      </div>
+      <div id="ex-modal-body" class="modal-scroll"></div>
+    </div>
+  </div>
+
+  <!-- Subtle toast notification -->
+  <div id="toast" class="toast is-hidden" role="status" aria-live="polite"></div>
+
+  <!-- App entry module -->
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
